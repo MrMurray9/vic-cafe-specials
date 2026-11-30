@@ -74,7 +74,7 @@
   }
 
   async function main() {
-    const res = await fetch("menu.json?v=20261102b");
+    const res = await fetch("menu.json?v=20261130");
     if (!res.ok) throw new Error("Could not load menu.json");
     const menu = await res.json();
 
@@ -83,8 +83,9 @@
     const wd = weekdayKey(now); // Sun..Sat
     const isWeekend = wd === "Sat" || wd === "Sun";
 
-    document.getElementById("month-label").textContent =
-      (menu.month || "") + " Menu";
+    const monthLabel = document.getElementById("month-label");
+    monthLabel.textContent =
+      (menu.month || "") + " Menu" + (menu.theme ? " · " + menu.theme : "");
 
     const dateLine = document.getElementById("date-line");
     const weekendNote = document.getElementById("weekend-note");
@@ -126,6 +127,10 @@
     const todayItems = menu.weekdays[showKey];
     fillSpecials(document.getElementById("today-specials"), todayItems);
 
+    const sandwichesLabel = document.getElementById("standing-sandwiches-label");
+    if (sandwichesLabel && menu.standing.sandwichesLabel) {
+      sandwichesLabel.textContent = menu.standing.sandwichesLabel;
+    }
     const sandwiches = document.getElementById("standing-sandwiches");
     sandwiches.innerHTML = "";
     (menu.standing.sandwiches || []).forEach((s) => {
@@ -133,8 +138,16 @@
       li.textContent = s;
       sandwiches.appendChild(li);
     });
-    document.getElementById("standing-salad").textContent =
-      menu.standing.salad || "—";
+    const salads = document.getElementById("standing-salads");
+    salads.innerHTML = "";
+    const saladItems =
+      menu.standing.salads ||
+      (menu.standing.salad ? [menu.standing.salad] : []);
+    saladItems.forEach((s) => {
+      const li = document.createElement("li");
+      li.textContent = s;
+      salads.appendChild(li);
+    });
     document.getElementById("standing-feature").textContent =
       menu.standing.feature || "—";
 

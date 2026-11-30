@@ -1,48 +1,52 @@
 {
   "cafe": "Canvas Cafe",
   "cafeFull": "Canvas Cafe",
-  "month": "November",
+  "month": "December",
+  "theme": "Christmas",
   "year": 2026,
   "timezone": "America/Edmonton",
   "weekdays": {
     "Mon": {
-      "soup": "Roasted Red Pepper and Tomato (Vegan)",
-      "savoury": "Cheesy Garlic Buns",
-      "sweet": "Milk Chocolate Sea Salt Cookies with Caramelized Cornflakes",
-      "muffin": "Chai Chocolate Chip"
+      "soup": "Thai Coconut Carrot Soup",
+      "savoury": "Cheesy Croissants",
+      "sweet": "Gingerbread Cookies or Christmas Sugar Cookies",
+      "muffin": "Peach Cinnamon"
     },
     "Tue": {
-      "soup": "French Onion",
-      "savoury": "Parmesan and Caramelized Shallot Scones",
-      "sweet": "Brownies",
-      "muffin": "Orange Blossom"
+      "soup": "Chicken Noodle Soup",
+      "savoury": "Meat Buns & Cheddar Cheese Buns",
+      "sweet": "Bread Pudding",
+      "muffin": "Berry Muffins"
     },
     "Wed": {
-      "soup": "Cream of Broccoli and Cheddar",
-      "savoury": "Soft Pretzel",
-      "sweet": "Cupcakes",
-      "muffin": "Rhubarb Crumble"
+      "soup": "Roasted Garlic Soup",
+      "savoury": "Soft Pretzels",
+      "sweet": "Angel Food Cake or Yellow Chiffon Cake",
+      "muffin": "Orange Mantecadas Muffins"
     },
     "Thu": {
-      "soup": "Italian Wedding Soup",
+      "soup": "Split Pea Soup",
       "savoury": "Green Onion Cakes",
-      "sweet": "Triple Chocolate Cookies",
-      "muffin": "Blueberry Oat"
+      "sweet": "Cinnamon Buns",
+      "muffin": "Hibiscus"
     },
     "Fri": {
-      "soup": "Cream of Mushroom",
-      "savoury": "Tomato, Spinach and Feta Focaccia",
-      "sweet": "Lemon Bars",
-      "muffin": "Carrot White Chocolate"
+      "soup": "Borscht",
+      "savoury": "Pizza Calzone",
+      "sweet": "Strawberry Donuts",
+      "muffin": "Strawberry Milk Chocolate with Streusel Topping"
     }
   },
   "standing": {
+    "sandwichesLabel": "Hot Sandwiches",
     "sandwiches": [
-      "Turkey Sandwich",
-      "Buffalo Chicken Wrap",
-      "Breakfast Sandwich"
+      "BBQ Roast Beef Sandwich"
     ],
-    "salad": "Cucumber Salad",
-    "feature": "Teriyaki Chicken Bowl"
+    "salads": [
+      "Panzanella Salad",
+      "Alternative: Cucumber Salad",
+      "Garden Salad"
+    ],
+    "feature": "Katsu Chicken Sandwich"
   }
 }

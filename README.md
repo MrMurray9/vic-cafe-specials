@@ -17,7 +17,7 @@ On Saturday or Sunday the page previews **Monday’s** specials and notes that t
 1. Open `menu.json`.
 2. Change `"month"` (and `"year"` if needed).
 3. Replace the Mon–Fri values under `"weekdays"` to match the new board photo.
-4. Edit `"standing"` only if sandwiches / salad / feature change.
+4. Edit `"standing"` only if hot sandwiches / salads / feature change. Optional `"theme"` (e.g. Christmas) appears on the month label.
 5. Commit and push to `main`. GitHub Pages updates in a minute or two.
 
 Optional: bump the `?v=YYYYMMDD` query on CSS/JS/JSON in `index.html` / `script.js` if you want a hard cache refresh.
